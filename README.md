@@ -8,6 +8,8 @@ Official [Homebrew](https://brew.sh) tap for [**Qwegn**](https://qwegn.app/) —
 brew install --cask qwegnai/tap/qwegn
 ```
 
+> On Homebrew 7+, trust the tap first if prompted (`brew tap qwegnai/tap && brew trust qwegnai/tap`).
+
 This installs `/Applications/Qwegn.app` (signed and Apple-notarized) and links the `qwg` CLI into your Homebrew `PATH` (`/opt/homebrew/bin/qwg`).
 
 ## Upgrade & Uninstall
