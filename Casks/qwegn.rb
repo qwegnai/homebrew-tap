@@ -15,7 +15,7 @@ cask "qwegn" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Qwegn.app"
   binary "#{appdir}/Qwegn.app/Contents/MacOS/qwg"
