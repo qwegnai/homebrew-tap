@@ -1,6 +1,6 @@
 cask "qwegn" do
-  version "0.52.0"
-  sha256 "63238a3ba9b61393cbbc41709e0044d73a4be1f61a326b0261ca9b9572385333"
+  version "0.52.1"
+  sha256 "1e5ef823fa604f08c1a1f5f655f495f163cbd9e12a017dcbee35f7093c52e803"
 
   url "https://github.com/qwegnai/qwegn/releases/download/v#{version}/Qwegn-#{version}-macos-arm64.dmg"
   name "Qwegn"
