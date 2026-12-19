@@ -1,6 +1,6 @@
 cask "qwegn" do
-  version "0.54.2"
-  sha256 "558e7a714270d4f9ce6ce0371c9a1f276655902f837cf1a4533d3abd1433ed8e"
+  version "0.55.2"
+  sha256 "b6907fc9d301eaaec0835798d7d99a4018d7585a4dcc5485c81cd3540a0b21ec"
 
   url "https://github.com/qwegnai/qwegn/releases/download/v#{version}/Qwegn-#{version}-macos-arm64.dmg"
   name "Qwegn"
@@ -18,6 +18,7 @@ cask "qwegn" do
 
   app "Qwegn.app"
   binary "#{appdir}/Qwegn.app/Contents/MacOS/qwg"
+  binary "#{appdir}/Qwegn.app/Contents/MacOS/qwg-agent"
 
   uninstall quit: "ai.qwegn.menu"
 
